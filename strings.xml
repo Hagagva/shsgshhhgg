@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StrongVPN</string>
+    <string name="status_disconnected">غير متصل</string>
+    <string name="status_connecting">جاري الاتصال المشفر...</string>
+    <string name="status_connected">متصل ومؤمّن بالكامل</string>
+    <string name="connect">اتصال</string>
+    <string name="disconnect">قطع الاتصال</string>
+    <string name="add_server">+ إضافة خادم</string>
+    <string name="import_file">استيراد ملف .conf</string>
+    <string name="kill_switch">إعدادات Kill Switch</string>
+</resources>
